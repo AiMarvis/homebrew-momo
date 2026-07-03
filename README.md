@@ -5,7 +5,9 @@ Homebrew tap for installing Momo on macOS.
 ## Install
 
 ```sh
-brew install --cask aimarvis/momo/momo
+brew tap aimarvis/momo
+brew trust aimarvis/momo
+brew install --cask momo
 ```
 
 ## Upgrade
