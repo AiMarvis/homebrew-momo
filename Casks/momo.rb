@@ -1,6 +1,6 @@
 cask "momo" do
   version "0.5.8"
-  sha256 "0d1fd6c264983c131c33d1a062c5f84fba97a340c0aaf51d871361bf047ae492"
+  sha256 "9197e2eecc700d47e54776cceaf63afdacfaab60430803381221c55bbe474094"
 
   url "https://github.com/AiMarvis/momo/releases/download/#{version}/Momo.app.tar.gz"
   name "Momo"
